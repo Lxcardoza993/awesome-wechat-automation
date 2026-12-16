@@ -152,6 +152,7 @@ WeChat Official Account automation spans publishing, content formatting, media m
 | [ChatGPT-wechat-bot](https://github.com/AutumnWhj/ChatGPT-wechat-bot) | 4720 | TypeScript | ChatGPT bot for WeChat that deploys OpenAI conversations through the Wechaty framework. | MIT |
 | [wechat-gptbot](https://github.com/iuiaoin/wechat-gptbot) | 609 | Python | Stable WeChat robot based on ChatGPT designed for low-risk personal-account automation. | MIT |
 | [BotFramework-WeChat](https://github.com/microsoft/BotFramework-WeChat) | 69 | C# | Adapter that enables Microsoft BotFramework bots to send and receive messages on WeChat. | MIT |
+| [Wechatai](https://wechatai.app/en/wechat-ai) | 1 | TypeScript | Self-hosted WeChat AI platform connecting chats to user-configured model channels and plugins with credits and reminders. | MIT |
 
 ## 🛠️ CLI / Developer Utilities
 
